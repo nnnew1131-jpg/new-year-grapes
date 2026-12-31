@@ -209,19 +209,19 @@
   @keyframes bellSwing{0%{transform:rotate(0)}25%{transform:rotate(14deg)}55%{transform:rotate(-11deg)}80%{transform:rotate(5deg)}100%{transform:rotate(0)}}
 
   /* grapes */
-  .grape-wrap{position:relative;max-width:28rem;margin:1.25rem auto 0}
-  .grape-grid{display:grid;grid-template-columns:repeat(6,1fr);column-gap:.625rem;row-gap:1rem;padding-top:.625rem}
-  @media (min-width:640px){.grape-grid{column-gap:.75rem}}
-  .grape-cell{display:flex;flex-direction:column;align-items:center;gap:.25rem}
-  .grape{position:relative;width:3rem;height:3.5rem;display:flex;align-items:center;justify-content:center;transition:transform 260ms ease-out,opacity 260ms ease-out,box-shadow 260ms ease-out}
-  @media (min-width:640px){.grape{width:3.5rem;height:4rem}}
+  .grape-wrap{position:relative;max-width:25rem;margin:1.25rem auto 0;padding:0 .375rem}
+  .grape-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:.5rem;row-gap:.875rem;padding-top:.75rem}
+  @media (min-width:640px){.grape-grid{column-gap:.625rem}}
+  .grape-cell{display:flex;flex-direction:column;align-items:center;gap:.25rem;min-width:0}
+  .grape{position:relative;width:2.55rem;height:3.05rem;max-width:100%;display:flex;align-items:center;justify-content:center;transition:transform 260ms ease-out,opacity 260ms ease-out,box-shadow 260ms ease-out}
+  @media (min-width:640px){.grape{width:3.05rem;height:3.65rem}}
   .grape svg.fruit{width:100%;height:100%;overflow:visible}
-  .grape-leaf{position:absolute;top:-.95rem;left:50%;z-index:2;width:2.6rem;height:23px;transform:translateX(-50%) rotate(7deg);pointer-events:none}
+  .grape-leaf{position:absolute;top:-.82rem;left:50%;z-index:2;width:2.2rem;height:20px;transform:translateX(-50%) rotate(7deg);pointer-events:none}
   .grape-leaf.alt{transform:translateX(-50%) rotate(-7deg)}
-  @media (min-width:640px){.grape-leaf{top:-1.05rem;width:2.9rem;height:26px}}
+  @media (min-width:640px){.grape-leaf{top:-.92rem;width:2.5rem;height:23px}}
   .grape-leaf.eaten{opacity:.3}
   .grape-current{animation:grapePulse .9s ease-in-out infinite}
-  @keyframes grapePulse{0%,100%{transform:scale(1.12)}50%{transform:scale(1.24)}}
+  @keyframes grapePulse{0%,100%{transform:scale(1.07)}50%{transform:scale(1.16)}}
   .grape-eaten{transform:scale(.82)}
   .grape-mark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:.875rem;color:var(--dim)}
   .grape-mark.current{font-size:1.125rem;color:var(--gold)}
